@@ -56,7 +56,7 @@ export default function Projects() {
                 </div>
 
                 <p className="mt-3 text-sm text-secondary line-clamp-3">
-                  {project.description}
+                  {project.longDescription}
                 </p>
 
                 {/* Reference Links */}

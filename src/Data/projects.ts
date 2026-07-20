@@ -39,7 +39,8 @@ export const projectsData: Project[] = [
 
     //to be filled
     liveVideo: "",
-    imageUrl: "",
+    imageUrl:
+      "https://res.cloudinary.com/dmmjwiuz7/image/upload/v1784533942/KaviosPix_gblw1p.png",
     // -----------------------------
 
     expVideo:
@@ -64,8 +65,8 @@ export const projectsData: Project[] = [
 
     tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Bootstrap"],
 
-    imageUrl: "",
-
+    imageUrl:
+      "https://res.cloudinary.com/dmmjwiuz7/image/upload/v1784534324/Books.Com_hdpcen.png",
     liveVideo: "",
 
     expVideo:
@@ -107,7 +108,8 @@ export const projectsData: Project[] = [
 
     tags: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Chart.js"],
 
-    imageUrl: "",
+    imageUrl:
+      "https://res.cloudinary.com/dmmjwiuz7/image/upload/v1784534111/TaskPilot_aizusl.png",
 
     liveVideo: "",
 
@@ -152,8 +154,8 @@ export const projectsData: Project[] = [
 
     tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Chart.js"],
 
-    imageUrl: "",
-
+    imageUrl:
+      "https://res.cloudinary.com/dmmjwiuz7/image/upload/v1784533134/avanya_ickaiz.png",
     liveVideo: "",
 
     expVideo:

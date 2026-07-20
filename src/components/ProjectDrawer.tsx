@@ -115,7 +115,7 @@ export default function ProjectDrawer({
                       Live Demo
                     </a>
                   )}
-
+                  {/* 
                   {project.liveVideo && (
                     <a
                       href={project.liveVideo}
@@ -126,9 +126,9 @@ export default function ProjectDrawer({
                       <PlayCircle size={18} />
                       Demo Video
                     </a>
-                  )}
+                  )} */}
 
-                  {project.expVideo && (
+                  {/* {project.expVideo && (
                     <a
                       href={project.expVideo}
                       target="_blank"
@@ -138,7 +138,7 @@ export default function ProjectDrawer({
                       <BookOpen size={18} />
                       Explanation
                     </a>
-                  )}
+                  )} */}
 
                   {project.frontendRepo && (
                     <a

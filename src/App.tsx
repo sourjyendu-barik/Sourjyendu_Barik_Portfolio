@@ -7,11 +7,11 @@ import Projects from "./components/Projects";
 //import Philosophy from "./components/Philosophy";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import ResumeModal from "./components/ResumeModal";
+//import ResumeModal from "./components/ResumeModal";
 
 export default function App() {
   const [activeSection, setActiveSection] = useState("hero");
-  const [isResumeOpen, setIsResumeOpen] = useState(false);
+  // const [isResumeOpen, setIsResumeOpen] = useState(false);
 
   // Smooth scroll helper to avoid custom CSS hacks
   const handleNavigate = (sectionId: string) => {
@@ -63,7 +63,7 @@ export default function App() {
       <main className="pt-20">
         <Hero
           onNavigate={handleNavigate}
-          onResumeClick={() => setIsResumeOpen(true)}
+          // onResumeClick={() => setIsResumeOpen(true)}
         />
         <Projects />
         <TechStack />
@@ -75,14 +75,14 @@ export default function App() {
       <Footer onNavigate={handleNavigate} />
 
       {/* Modal: Detailed interactive Resume with print options */}
-      <AnimatePresence>
+      {/* <AnimatePresence>
         {isResumeOpen && (
           <ResumeModal
             isOpen={isResumeOpen}
             onClose={() => setIsResumeOpen(false)}
           />
         )}
-      </AnimatePresence>
+      </AnimatePresence> */}
     </div>
   );
 }

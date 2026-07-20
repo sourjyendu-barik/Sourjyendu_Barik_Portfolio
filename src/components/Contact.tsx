@@ -2,13 +2,13 @@ import { useState, ChangeEvent, FormEvent } from "react";
 import {
   Mail,
   Github,
-  Send,
+  // Send,
   Clipboard,
   Check,
-  Sparkles,
+  //  Sparkles,
   Linkedin,
 } from "lucide-react";
-
+import { emailAddress, gitProfile, linkedinUrl } from "../Data/urls";
 export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",
@@ -16,13 +16,10 @@ export default function Contact() {
     subject: "",
     message: "",
   });
-  const linkedinUrl =
-    "https://www.linkedin.com/in/sourjyendu-kumar-barik-57880b21a";
+
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
-
-  const emailAddress = "sourjyendubarik7798@gmail.com";
 
   const handleCopyEmail = async () => {
     try {
@@ -34,34 +31,34 @@ export default function Contact() {
     }
   };
 
-  const handleInputChange = (
-    e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
-  ) => {
-    const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
-  };
+  // const handleInputChange = (
+  //   e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
+  // ) => {
+  //   const { name, value } = e.target;
+  //   setFormData((prev) => ({ ...prev, [name]: value }));
+  // };
 
-  const handleSubmit = (e: FormEvent) => {
-    e.preventDefault();
-    if (!formData.name || !formData.email || !formData.message) return;
+  // const handleSubmit = (e: FormEvent) => {
+  //   e.preventDefault();
+  //   if (!formData.name || !formData.email || !formData.message) return;
 
-    setIsSubmitting(true);
-    // Simulate API request delay
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSubmitted(true);
-      // Save submission in local storage for developer reference/sanity
-      const submissions = JSON.parse(
-        localStorage.getItem("contact_submissions") || "[]",
-      );
-      submissions.push({
-        ...formData,
-        date: new Date().toISOString(),
-      });
-      localStorage.setItem("contact_submissions", JSON.stringify(submissions));
-      setFormData({ name: "", email: "", subject: "", message: "" });
-    }, 1200);
-  };
+  //   setIsSubmitting(true);
+  //   // Simulate API request delay
+  //   setTimeout(() => {
+  //     setIsSubmitting(false);
+  //     setIsSubmitted(true);
+  //     // Save submission in local storage for developer reference/sanity
+  //     const submissions = JSON.parse(
+  //       localStorage.getItem("contact_submissions") || "[]",
+  //     );
+  //     submissions.push({
+  //       ...formData,
+  //       date: new Date().toISOString(),
+  //     });
+  //     localStorage.setItem("contact_submissions", JSON.stringify(submissions));
+  //     setFormData({ name: "", email: "", subject: "", message: "" });
+  //   }, 1200);
+  // };
 
   return (
     <section id="contact" className="py-24 px-6 bg-background">
@@ -112,6 +109,7 @@ export default function Contact() {
                 <div className="flex gap-2.5 pt-1.5">
                   <a
                     href={`https://mail.google.com/mail/?view=cm&fs=1&to=${emailAddress}`}
+                    target="_blank"
                     className="font-sans text-xs font-semibold text-system-blue hover:underline"
                   >
                     Send mail
@@ -142,7 +140,7 @@ export default function Contact() {
             {/* GitHub Card */}
             <a
               id="contact-card-github"
-              href="https://github.com/sourjyendu-barik"
+              href={gitProfile}
               target="_blank"
               rel="noreferrer"
               className="p-6 bg-white rounded-2xl border border-border-subtle shadow-sm flex items-start gap-4 hover:shadow-md hover:border-secondary/40 transition-all duration-300 group"
