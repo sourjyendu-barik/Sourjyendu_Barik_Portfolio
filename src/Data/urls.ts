@@ -1,5 +1,5 @@
 export const resumeLink =
-  "https://drive.google.com/file/d/15h9taESKQJehgVEbo4aPyfXvJHaaZF4h/view?usp=sharing";
+  "https://drive.google.com/file/d/1K78cEyI8xBck-ibT9i2KNhLRFxfbBWur/view?usp=sharing";
 
 export const emailAddress = "sourjyendubarik7798@gmail.com";
 
